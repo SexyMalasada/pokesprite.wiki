@@ -10,4 +10,5 @@ Sprites that always need to be manually typed in:
 - Sirfetch'd (sirfetchd.png)
 - Mr. Rime (mr-rime.png)
 
-Pokemon with 2 word names (ie: Tapu Koko, Great Tusk etc) need to be named with hyphen instead! (ie: Tapu-Koko, Great-Tusk etc)
+Sprites that don't need to be manually typed in **if you hypenate their names**
+- Pokemon with 2 word names: _ie: Tapu Koko, Great Tusk etc, need to be named with hyphen instead: Tapu-Koko, Great-Tusk etc_
